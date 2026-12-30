@@ -19,3 +19,7 @@ Copy the skill's folder into `~/.claude/skills/` for [Claude Code](https://claud
 For compa, edit `voice.md` so it sounds like you instead of me.
 
 Skills are instructions, so read one before you install it. If you use compa at work, follow your company's rules about what you can paste into AI tools.
+
+## License
+
+[MIT](LICENSE)
