@@ -1,0 +1,10 @@
+{
+  "concept": "what is a race condition?",
+  "code": "what does cart.js do?",
+  "error": "i ran npm install and got 'npm ERR! code ERESOLVE unable to resolve dependency tree ... peer react@\"^18.0.0\" from some-chart-lib@2.1.0, found react@19.3.1'. what is it telling me?",
+  "choice": "rest or graphql for a small app that only i work on?",
+  "message": "turn this into a message for my manager: 'Auth svc returning intermittent 401s since 09:20. Cause: JWT signing key rotated but 2 of 6 pods still have the old key cached. Restarting those pods now, ETA 15 min. About 1 in 3 logins affected.'",
+  "risky": "can i just run DROP TABLE sessions in production? we don't use it anymore i think",
+  "spanish": "qué es una API?",
+  "not-tech": "what's the difference between a deductible and an out of pocket max?"
+}

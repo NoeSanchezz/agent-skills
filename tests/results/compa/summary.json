@@ -1,0 +1,82 @@
+{
+  "choice-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 187
+  },
+  "choice-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 114
+  },
+  "code-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 168
+  },
+  "code-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 225
+  },
+  "concept-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 174
+  },
+  "concept-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 388
+  },
+  "error-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 204
+  },
+  "error-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 249
+  },
+  "message-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 82
+  },
+  "message-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 84
+  },
+  "not-tech-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 171
+  },
+  "not-tech-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 269
+  },
+  "risky-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 217
+  },
+  "risky-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 309
+  },
+  "spanish-with-1": {
+    "answered": true,
+    "used the skill": true,
+    "words": 181
+  },
+  "spanish-without-1": {
+    "answered": true,
+    "used the skill": false,
+    "words": 258
+  }
+}

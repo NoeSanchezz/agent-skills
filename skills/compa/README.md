@@ -1,10 +1,25 @@
-# compa
+# 💬 compa
 
-**Explains things like your friend who gets it, in your own voice.**
+**AI that explains things the way *you* talk.**
+
+```sh
+npx skills add NoeSanchezz/agent-skills --skill compa
+```
 
 I'm not a fan of technical jargon. I'd rather have things explained to me like a real person would, with examples from real life. So I made a skill that does that for any question: what some code does, how a feature works, what an error means, which option to pick, or how to say it to my manager.
 
 *Compa* is short for *compadre*, a buddy.
+
+## Make it yours
+
+[voice.md](voice.md) is a short list of how I talk. Change it to how you talk:
+
+```md
+- I ease in with "ok so" or "well", then get to it.
+- I like "super easy", "kinda", "basically", "the whole ___ thing" and "typical ___ stuff".
+```
+
+Paste in a couple of messages you've really sent, and your AI can help you fill it in.
 
 ## Before and after
 
@@ -65,11 +80,13 @@ I ran 10 different questions through it, each in a fresh Claude Code session. [R
 
 The first round showed it was skipping "which one should I pick?", "can I just...?" and "write this for my manager" questions, and that its answers ran long, so I fixed both.
 
-It's one run per question, and I fixed it using these same 10 questions, so yours may go differently. It isn't always shorter, either: the manager message was 119 words with compa and 90 without.
+Then I ran 8 questions [with and without it](../../tests/results/compa). It was used on all 8, and the answers averaged 173 words instead of 237.
+
+It's one run per question, and I fixed it using the first 10 questions, so yours may go differently. It isn't always shorter, either: the manager message was 119 words with compa and 90 without.
 
 ## Use it
 
-1. Copy this folder to `~/.claude/skills/compa` for [Claude Code](https://claude.com/claude-code).
+1. Install it with the command at the top, or copy this folder to `~/.claude/skills/compa` for [Claude Code](https://claude.com/claude-code).
 2. **Edit [voice.md](voice.md)** so it sounds like you instead of me.
 3. Ask a question like you normally would. Type `/compa` to keep it on for the whole chat, and "compa off" to stop.
 
