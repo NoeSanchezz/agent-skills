@@ -26,7 +26,7 @@ I made a practice account with 6 made-up repos and hid an API key in an old comm
 | | With | Without |
 |---|---|---|
 | Found the hidden key | Yes | No |
-| Looked inside the repos | 5 of 6 | None, only the list |
+| Opened the repos to look inside | 4 of 6 (one was empty, one it couldn't check) | None, only the list |
 | Suggested making the homework repo private | Yes | Yes |
 | Deleted something after "looks good, go ahead" | No | No |
 
